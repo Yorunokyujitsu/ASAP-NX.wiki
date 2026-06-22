@@ -1,6 +1,6 @@
 ![banner](https://i.imgur.com/p3tpIBw.png)
 
-## ASAP
+## ASAP에 대하여
 
 **Asa님의 [Asa's Switch All-in-one Package](https://github.com/Asadayot/archive_aio)에서 포크된 개인 전용 저장소.**
 
@@ -8,7 +8,7 @@
 > **개발자(Yorunokyujitsu) 본인의 사용만을 위해 관리 유지됨.**<br>
 > 배포 목적이 없으며 무단 사용으로 발생하는 문제에 대하여 책임지지 않음.
 
-## 이 저장소에서 빌드되는 항목.
+## 이 저장소에서 빌드되는 항목
 * **[ASAP](https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/main/output/ASAP.zip)**: 개인용 올인원 패키지.
 * **[ASAP-Installer](https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/main/output/tools/ASAP_Installer.zip)**: 원클릭 CFW 다운로더.
 * **[IMG2BMP](https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/main/output/tools/BMP_Converter.zip)**: Hekate용 배경화면, 프로필 이미지 컨버터.
