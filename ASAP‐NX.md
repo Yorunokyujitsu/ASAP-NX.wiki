@@ -1,6 +1,6 @@
 ![banner](https://i.imgur.com/p3tpIBw.png)
 
-# ASAP-NX
+## ASAP
 
 **Asa님의 [Asa's Switch All-in-one Package](https://github.com/Asadayot/archive_aio)에서 포크된 개인 전용 저장소.**
 
