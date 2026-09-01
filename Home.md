@@ -19,7 +19,7 @@
 > **CTCaer** - 커스텀 [부트로더와 GUI](https://github.com/CTCaer/hekate).<br>
 > **Atmosphere-NX** - 닌텐도 스위치를 위한 [커스텀 펌웨어](https://github.com/Atmosphere-NX/Atmosphere).<br>
 > **switchbrew** - 홈브류 실행을 위한 [로더](https://github.com/switchbrew/nx-hbloader).<br>
-> **ITotalJustice** - Atmosphère를 위한 커스텀 [홈브류 메뉴](https://github.com/ITotalJustice/sphaira).<br>
+> **ITotalJustice, NaGaa95** - Atmosphère를 위한 커스텀 [홈브류 메뉴](https://github.com/ITotalJustice/sphaira).<br>
 > **suchmememanyskill** - 페이로드 베이스 [파일 매니져](https://github.com/suchmememanyskill/TegraExplorer).<br>
 > **shchmue** - 디바이스 암호화, 개인키 덤퍼.<br>
 > **hwfly-nx**, **sthetix**와 **rehius** - 아두이노 플래싱 툴박스.<br>
